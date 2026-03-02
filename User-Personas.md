@@ -1,6 +1,5 @@
 
-
-###User Personas###
+### User Personas ###
 
 Competitive Athlete User
 Name: Jason LaPierre
