@@ -53,4 +53,4 @@ Motivation:
 * Enjoy seeing visible progress over time
 * Achieve small milestones from time to time
 
-### "I want an app that keeps me consistent, motivated, and healthy without making fitness feel overwhelming."
+Quote: "I want an app that keeps me consistent, motivated, and healthy without making fitness feel overwhelming."
