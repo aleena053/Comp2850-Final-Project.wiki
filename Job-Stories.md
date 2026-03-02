@@ -1,4 +1,4 @@
-### Job Stories ###
+### Job Story 1 ###
 
 Jason LaPierre's Job Story
 
@@ -26,3 +26,31 @@ So I can register early and prepare.
 When competition results are published,
 I want to compare my result against my personal best and past performances,
 So I can evaluate my improvement.
+
+
+***
+
+### Job Story 2 ###
+
+Bella Thompson's Job Story
+
+1. View Daily Workout Plan
+When I open the app,
+I want to see a suggested workout for the day,
+So I do not have to plan my own routine.
+
+2. Track Completed Workouts
+When I finish a workout,
+I want to mark a workout as completed,
+So I can track my consistency.
+
+3. View Progress Summary
+When I open the app,
+I want to see simple progress statistics,
+So that I know whether I am improving
+
+4. Set Workout Reminders
+When I open the app,
+I want to set reminders for workout days,
+So that I do not forget to exercise.
+
