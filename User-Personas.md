@@ -79,3 +79,33 @@ Motivation:
 * Stopping all harmful content
 
 Quote: "I want an app that makes it easy for me to make the platform a safe place for everyone."
+
+### User Persona 4 ###
+
+Name: Sarah Mitchell
+Age: 28
+Occupation: Certified Personal Trainer
+Fitness Level: Highly Active / Professional
+
+Goals:
+* Create personalised workout and nutrition plans quickly
+* Track client progress (weight, strength, measurements, performance)
+* Keep clients motivated and accountable
+* Manage multiple clients efficiently in one platform
+* Deliver a professional, high-quality coaching experience
+
+Frustrations:
+* Clients forget to log their workouts or meals
+* Spending too much time updating plans manually
+* The app is not flexible enough to customise workouts
+* Hard to see all client progress in one place
+* Clients lose motivation between sessions
+* App glitches slow down work
+
+Motivations:
+* Beat personal bests
+* Optimize performance using data
+* Compete and rank well in events
+
+Quote:
+"I want one app that shows my full athletic profile across every sport I train in."
