@@ -80,6 +80,8 @@ Motivation:
 
 Quote: "I want an app that makes it easy for me to make the platform a safe place for everyone."
 
+***
+
 ### User Persona 4 ###
 
 Name: Sarah Mitchell
