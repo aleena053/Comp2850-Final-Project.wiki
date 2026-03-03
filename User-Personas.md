@@ -102,11 +102,11 @@ Frustrations:
 * The app is not flexible enough to customise workouts
 * Hard to see all client progress in one place
 * Clients lose motivation between sessions
-* App glitches slow down work
+* Glitches in app slow down work
 
 Motivations:
 * Beat personal bests
-* Optimize performance using data
+* Optimise performance using data
 * Compete and rank well in events
 
 Quote:
