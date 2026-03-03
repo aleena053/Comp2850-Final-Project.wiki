@@ -54,3 +54,29 @@ When I open the app,
 I want to set reminders for workout days,
 So that I do not forget to exercise.
 
+***
+
+### Job Story 3 ###
+
+Admin's Job Story
+
+1. Detecting Harmful Messages
+When a user sends messages to another user,
+I want to detect offensive or bullying content,
+So that I can prevent harassment and protect the users.
+
+2. Enforcing Rules
+When a user breaks the rules,
+I want to warn, mute or suspend the user,
+So I can maintain a safe environment.
+
+3. Reviewing Reports
+When a user reports inappropriate content,
+I want to quickly review the context,
+So I can take action to address the issue.
+
+4. Monitor Discussions
+When a group of users interact,
+I want to monitor the messages sent between each other,
+So I can detect any toxic behaviour.
+
