@@ -58,7 +58,7 @@ So that I do not forget to exercise.
 
 ### Job Story 3 ###
 
-Admin's Job Story
+Administrator's Job Story
 
 1. Detecting Harmful Messages
 When a user sends messages to another user,
