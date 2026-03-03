@@ -54,3 +54,28 @@ Motivation:
 * Achieve small milestones from time to time
 
 Quote: "I want an app that keeps me consistent, motivated, and healthy without making fitness feel overwhelming."
+
+***
+
+### User Persona 3 ###
+
+Administrator
+
+Goals:
+* Keeping the platform safe
+* Detecting and Addressing bullying
+* Taking action on inappropriate behaviour from users
+* Monitoring group discussions
+* Responding quickly to reports
+
+Concerns / Frustrations:
+* Too many reports to deal with at once
+* Offensive messages go undetected
+* Users ignoring platform rules
+
+Motivation:
+* Proud of maintaining a safe community
+* Seeing more positive interactions between users over time
+* Stopping all harmful content
+
+Quote: "I want an app that makes it easy for me to make the platform a safe place for everyone."
