@@ -1,3 +1,3 @@
-[exercise-planner-erd.drawio](https://github.com/user-attachments/files/25821115/exercise-planner-erd.drawio)
+<img width="1259" height="731" alt="exercise-planner-erd drawio" src="https://github.com/user-attachments/assets/3864307d-0ed1-4606-938c-e6f6c7fc8189" />
 
 This Entity Relationship Diagram represents the database structure for the fitness planner application. The User entity is the core of the system and is associated with TrainingPlans, Workouts, and CompetitionResults. Training plans consist of multiple PlannedWorkouts, which define scheduled activities with specific targets. The Sport entity standardizes activity types and is referenced by workouts, planned workouts, and competitions. Competitive events are stored in the Competition entity, while the CompetitionResult associative entity records user participation and results in competitions. The design follows normalization principles to reduce redundancy and maintain clear relationships between entities.
