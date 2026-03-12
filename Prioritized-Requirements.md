@@ -5,6 +5,7 @@ To ensure effective development planning, the MoSCoW prioritization method was u
 - Should Have
 - Could Have
 - Won't Have
+
 This prioritization helps the development team focus on delivering the Minimum Viable Product first while allowing additional functionality to be added if time permits.
 
 # Requirements Table
