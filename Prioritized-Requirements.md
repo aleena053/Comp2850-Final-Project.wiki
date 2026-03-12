@@ -8,5 +8,5 @@ To ensure effective development planning, the MoSCoW prioritization method was u
 This prioritization helps the development team focus on delivering the Minimum Viable Product first while allowing additional functionality to be added if time permits.
 
 # Requirements Table
-![alt](url)
+![](url)
 <img width="522" height="548" alt="Prioritised Requirements for Fitness Planner" src="https://github.com/user-attachments/assets/c0f9afea-6d2a-4270-97ec-d3e186960475" />
