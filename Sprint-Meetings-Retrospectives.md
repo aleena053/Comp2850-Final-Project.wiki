@@ -45,10 +45,21 @@ After reflecting on the work completed, the team agreed on the following actions
 
 # Sprint Meeting Week 3
 ## Overview
+Week 3's sprint meeting was held to review the work that has been done and further proceed with the development stage of the app. The team discussed about splitting the tasks. In particular, who will be doing which part of the code.
 
-## Agenda
+Sprint Duration: 1 hour
+Meeting Date: 13 March 2026
+Participants: 
+- Ibrahim
+- Angelyn
+- Naza
+- Aleena
 
-## Goals
+## Sprint Goals
+The goals for this sprint was:
+- Delegate the tasks of backend coding 
+- Create the UI based off the wireframes
+
 
 
 
