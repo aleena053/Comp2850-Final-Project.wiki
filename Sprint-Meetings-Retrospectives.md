@@ -60,6 +60,8 @@ The goals for this sprint was:
 - Delegate the tasks of backend coding 
 - Create the UI based off the wireframes
 
+(create the logic for User, finish the UI asap, finish the database)
+
 
 
 
