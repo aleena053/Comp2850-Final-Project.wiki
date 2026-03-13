@@ -8,6 +8,7 @@ Participants:
 - Naza
 - Aleena
 - Angelyn
+- Ibrahim
 
 # Sprint Goals
 The primary objectives for Week 1 were:
