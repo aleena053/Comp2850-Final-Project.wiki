@@ -43,5 +43,12 @@ After reflecting on the work completed, the team agreed on the following actions
 - Start implementing the database structure based on the ERD
 - Continue documenting project progress in the repository
 
+# Sprint Meeting Week 3
+## Overview
+
+## Agenda
+
+## Goals
+
 
 
