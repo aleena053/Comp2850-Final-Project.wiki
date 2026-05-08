@@ -66,7 +66,7 @@ Provides details about database tables, relationships and backend storage design
 ### [Class Diagram](https://github.com/aleena053/Comp2850-Final-Project/wiki/Class-Diagram)
 Illustrates how major system components interact within the application architecture.
 
-### Testing Strategy
+### [Testing Strategy](url)
 Documents testing methods used to verify functionality and identify bugs.
 
 ### [Sprint Meetings & Retrospectives](https://github.com/aleena053/Comp2850-Final-Project/wiki/Sprint-Meetings-Retrospectives)
