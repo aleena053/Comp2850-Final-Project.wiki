@@ -74,7 +74,7 @@ source venv/bin/activate
 python3 -m pip install -r requirements.txt
 ```
  
-Set the following environment variables before running:
+Set the following environment variables in config.py before running:
  
 ```bash
 DB_HOST=localhost
