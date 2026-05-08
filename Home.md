@@ -125,9 +125,11 @@ The aim of the app is to create an accessible fitness platform that balances sim
 
 The project also demonstrates key software engineering practices such as requirement gathering, iterative design, database development, testing, and collaborative teamwork.
 
-### Team members and their roles
-- Angelyn Soe (Database Systems & Mangement Lead)
-- Ibrahim Patel (General Code Development & Integration Lead)
-- Aleena Anwar (User Interface & Interface Designer)
-- Naza Azim Nazary (Documentation & Technical Communications Lead)
-(Add team members names and their roles, insert links to the other pages, project requirements, class diagram, architecture overview, tech stack, sprint progresses and testings)
+## Team
+ 
+| Name | Role |
+|---|---|
+| Angelyn Soe | Database Systems & Management Lead |
+| Ibrahim Patel | General Code Development & Integration Lead |
+| Aleena Anwar | User Interface & Designer |
+| Naza Azim Nazary | Documentation & Technical Communications Lead |
