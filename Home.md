@@ -54,7 +54,7 @@ Outlines user stories, functional requirements, and system expectations gathered
 ### [Wireframes](https://github.com/aleena053/Comp2850-Final-Project/wiki/Wireframes)
 Shows early interface sketches and layout ideas created before implementation began.
 
-### System Planning
+### [System Planning](https://github.com/aleena053/Comp2850-Final-Project/wiki/System-Planning)
 Covers project planning activities such as timelines, feature prioritization, and development milestones.
 
 ### Design Choices
