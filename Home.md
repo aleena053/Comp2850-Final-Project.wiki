@@ -69,14 +69,16 @@ Professionals who manage multiple clients, assign personalised training plans, a
  
 ```bash
 cd fitness_backend
-pip install -r requirements.txt
+python3 -m venv venv
+source venv/bin/activate
+python3 -m pip install -r requirements.txt
 ```
  
 Set the following environment variables before running:
  
 ```bash
 DB_HOST=localhost
-DB_USER=your_db_user
+DB_USER=root
 DB_PASSWORD=your_db_password
 DB_NAME=fitness_app
 DB_PORT=3306
@@ -85,10 +87,18 @@ DB_PORT=3306
 Then start the server:
  
 ```bash
-python app.py
+python3 app.py
 ```
  
 The API will be available at `http://localhost:5001`.
+
+To run the server again after initial installation you only need to run:
+```bash
+cd fitness_backend
+source venv/bin/activate
+python3 app.py
+```
+
  
 ### Android Setup
 1. Open the project root in Android Studio.
