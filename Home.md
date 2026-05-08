@@ -54,6 +54,9 @@ People who exercise regularly and want an easy way to log activities and maintai
 ### Competitive Athletes
 More advanced users training for races, events, or personal performance goals who require structured planning and progress analysis.
 
+### Personal Trainers
+Professionals who manage multiple clients, assign personalised training plans, and monitor client workout history through a dedicated trainer dashboard.
+ 
 ---
 
 ## Setup & Installation
