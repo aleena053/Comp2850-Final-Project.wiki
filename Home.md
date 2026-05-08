@@ -57,7 +57,7 @@ Shows early interface sketches and layout ideas created before implementation be
 ### [System Planning](https://github.com/aleena053/Comp2850-Final-Project/wiki/System-Planning)
 Covers project planning activities such as timelines, feature prioritization, and development milestones.
 
-### Design Choices
+### [Design Choices](https://github.com/aleena053/Comp2850-Final-Project/wiki/Design-Choices)
 Explain key technical decisions made throughout development and why certain solution were selected.
 
 ### [Entity-Relationship Diagram (ERD)](https://github.com/aleena053/Comp2850-Final-Project/wiki/Entity%E2%80%90Relationship-Diagram)
