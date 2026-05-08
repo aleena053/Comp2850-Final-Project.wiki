@@ -20,8 +20,6 @@ The requirements table is shown below:
 <img width="519" height="549" alt="Prioritised Requirements for Fitness Planner" src="https://github.com/user-attachments/assets/14175bd1-9b50-4846-a23a-50f31b1cd803" />
 
 ---
-
-# Prioritized Requirements
  
 ## Overview
  
