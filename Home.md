@@ -1,37 +1,46 @@
 # Fitness Planner Mobile App
 A mobile application that allows users to track workouts, plan fitness routines, and monitor progress over time. The platform supports casual users and competitive athletes by providing structured workout tracking and performance insights. The goal of the platform is to provide flexibility for different fitness levels.
+> **Status:** Completed — COMP2850 Final Project
 
+---
 
-## Core Functionality
-The app currently includes several major features:
+## Tech Stack
+ 
+| Layer | Technology |
+|---|---|
+| Mobile Client | Kotlin / Android SDK |
+| HTTP Client | Retrofit2 + OkHttp |
+| Backend API | Python / Flask |
+| Database | MySQL |
+| Password Security | Werkzeug (bcrypt) |
+ 
+---
+
+## Core Features
+ 
 ### Account Management
-- User sign up functionality
-- Secure login system
+- User sign up and secure login
 - Password encryption for account protection
-
 ### Activity Tracking
-- Record multiple exercise types
-- Save workout details such as duration, distance, and date
-- Edit previously logged activities
-- Delete unwanted entries
-
+- Record multiple exercise types (running, cycling, gym, swimming, and more)
+- Save workout details such as duration, distance, pace, and heart rate
+- Edit and delete previously logged activities
 ### Dashboard Analytics
-- Visual summaries of completed activies
-- Performance statistics
-- Progress tracking dashboards
-
+- Visual weekly distance bar chart
+- Performance statistics (distance, duration, avg pace, avg heart rate)
+- Progress tracking across time
 ### Training Plans
-- Users can create structured exercise plans
+- Create structured exercise plans with start and end dates
 - Supports goal-based training schedules
-- Helps users prepare for longer-term objectives
-
-### Race Tracking
-- Record upcoming races/events
-- Store completed race results
-- Track personal best performances
-
-### Database Integration
-- Stores all user information securely 
+- Trainers can assign plans directly to clients
+### Race & Competition Tracking
+- Record upcoming races and events
+- Log completed race results with finish time and position
+- Automatic personal best detection per event type
+### Messaging
+- Direct one-to-one messaging between users
+- Group conversations with username-based member management
+---
 
 ## Intended Users
 The app is designed to support a wide range of users with different fitness goals.
@@ -44,6 +53,45 @@ People who exercise regularly and want an easy way to log activities and maintai
 
 ### Competitive Athletes
 More advanced users training for races, events, or personal performance goals who require structured planning and progress analysis.
+
+---
+
+## Setup & Installation
+ 
+### Prerequisites
+- Android Studio (for the mobile client)
+- Python 3.x and pip (for the backend)
+- A running MySQL instance
+### Backend Setup
+ 
+```bash
+cd fitness_backend
+pip install -r requirements.txt
+```
+ 
+Set the following environment variables before running:
+ 
+```bash
+DB_HOST=localhost
+DB_USER=your_db_user
+DB_PASSWORD=your_db_password
+DB_NAME=fitness_app
+DB_PORT=3306
+```
+ 
+Then start the server:
+ 
+```bash
+python app.py
+```
+ 
+The API will be available at `http://localhost:5001`.
+ 
+### Android Setup
+1. Open the project root in Android Studio.
+2. Update the base URL in `RetrofitClient.kt` to point to your running backend.
+3. Build and run on an emulator or physical device.
+---
 
 ## Documentation Structure
 Project documentation is separated into multiple sections across the GitHub Wiki. Each page focuses on a specific stage of development.
