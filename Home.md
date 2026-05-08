@@ -69,7 +69,7 @@ Illustrates how major system components interact within the application architec
 ### Testing Strategy
 Documents testing methods used to verify functionality and identify bugs.
 
-### Sprint Meetings and Retrospectives
+### [Sprint Meetings & Retrospectives](https://github.com/aleena053/Comp2850-Final-Project/wiki/Sprint-Meetings-Retrospectives)
 Contains meeting notes, discussions and progress updates from throughout development. Also highlights lessons learned, challenges faced, and improvements made during the project lifecycle.
 
 ## Project Goal
