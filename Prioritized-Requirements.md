@@ -46,10 +46,10 @@ These features were desirable but depended on available time after higher-priori
 - **Competition calendar view** — A visual monthly calendar that highlights dates with upcoming competitions using coloured markers. Implemented as a custom `CompetitionCalendarView`.
 - **In-app messaging** — Direct one-to-one and group messaging between users, allowing athletes to communicate with their trainers and teammates without leaving the app.
 - **Edit and delete workouts** — The ability to correct or remove logged workouts. Included to improve data accuracy and user control.
+- **Real-time messaging (WebSockets)** — Messages are fetched on demand rather than pushed in real time. A live connection was out of scope for this iteration.
 ### Won't Have
 These items were considered during requirements gathering but explicitly excluded from this project cycle.
  
-- **Real-time messaging (WebSockets)** — Messages are fetched on demand rather than pushed in real time. A live connection was out of scope for this iteration.
 - **Social features (following, public profiles)** — The app focuses on personal and trainer-client tracking rather than a broader social network model.
 - **Wearable device integration** — Automatically importing data from fitness trackers or smartwatches was not in scope.
 - **Nutrition tracking** — Logging food intake and calorie counts was not part of the defined user needs for this project.
