@@ -58,6 +58,30 @@ So that I do not forget to exercise.
 
 ### Job Story 3 ###
 
+Sarah Mitchell's Job Story
+
+1. Create Client Workout Plan
+When I add a new client to the app,
+I want to quickly create and assign a personalised workout plan,
+So that I can start their programme without wasting time.
+
+2. View All Client Progress
+When I open the app,
+I want to see a clear overview of all my clients’ progress in one place,
+So that I can quickly identify who needs extra support.
+
+3. Update Client Programme
+When a client improves or struggles with an exercise,
+I want to easily adjust their workout plan,
+So that their training stays effective and appropriate.
+
+4. Message Clients Directly
+When a client misses a workout or logs a result,
+I want to send them a message through the app,
+So that I can keep them motivated and accountable.
+
+### Job Story 4 ###
+
 Administrator's Job Story
 
 1. Detecting Harmful Messages
@@ -81,27 +105,3 @@ I want to monitor the messages sent between each other,
 So I can detect any toxic behaviour.
 
 ***
-
-### Job Story 4 ###
-
-Sarah Mitchell's Job Story
-
-1. Create Client Workout Plan
-When I add a new client to the app,
-I want to quickly create and assign a personalised workout plan,
-So that I can start their programme without wasting time.
-
-2. View All Client Progress
-When I open the app,
-I want to see a clear overview of all my clients’ progress in one place,
-So that I can quickly identify who needs extra support.
-
-3. Update Client Programme
-When a client improves or struggles with an exercise,
-I want to easily adjust their workout plan,
-So that their training stays effective and appropriate.
-
-4. Message Clients Directly
-When a client misses a workout or logs a result,
-I want to send them a message through the app,
-So that I can keep them motivated and accountable.
