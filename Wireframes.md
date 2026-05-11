@@ -81,3 +81,8 @@ Reached by tapping a client on the Business Dashboard. The screen is labelled wi
  
 **Trainer-client relationship as a list:** Representing clients as a simple vertical list on the trainer dashboard kept the design focused on quick access to individual client profiles rather than aggregate statistics.
 
+---
+
+## Things to note
+
+The wireframes served as a starting reference during the early development stages of Avarts. The end product does differ slightly from this version of the wireframes due to design choices in the later weeks of development.
